@@ -1,4 +1,4 @@
-LUVORA
+LUVORA.
 
 LUVORA – Learn Languages, Connect Worldwide.
 
